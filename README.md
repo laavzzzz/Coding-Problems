@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/laavzzzz/Coding-Problems/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/laavzzzz/Coding-Problems/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/laavzzzz/Coding-Problems/tree/master/0633-sum-of-square-numbers) |
 | [1201-ugly-number-iii](https://github.com/laavzzzz/Coding-Problems/tree/master/1201-ugly-number-iii) |
@@ -423,4 +424,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/laavzzzz/Coding-Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/laavzzzz/Coding-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
